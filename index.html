@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Durmiendo en la calle</title>
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --panel:#ffffff;
+      --txt:#111827;
+      --muted:#6b7280;
+      --line:rgba(17,24,39,.12);
+      --shadow: 0 12px 30px rgba(17,24,39,.10);
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial,sans-serif;
+      background:
+        radial-gradient(1200px 700px at 20% 0%, rgba(59,130,246,.10) 0%, rgba(59,130,246,0) 55%),
+        radial-gradient(1000px 700px at 85% 10%, rgba(168,85,247,.10) 0%, rgba(168,85,247,0) 55%),
+        var(--bg);
+      color:var(--txt);
+    }
+    .wrap{max-width:1200px;margin:0 auto;padding:28px 18px 46px}
+    header{
+      display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
+      padding:18px 18px 10px;
+      background: linear-gradient(180deg, rgba(255,255,255,.85), rgba(255,255,255,.55));
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+    h1{margin:0;font-size: clamp(22px, 2.4vw, 34px);letter-spacing:.2px;text-transform:lowercase}
+    .hint{margin:0;color:var(--muted);font-size:14px}
+
+    /* galería fija: 4 por fila SIEMPRE */
+    .gallery{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap:16px;
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,1), rgba(255,255,255,.92));
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      overflow:hidden;
+      box-shadow: var(--shadow);
+      transform: translateZ(0);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+      min-width:0;
+    }
+    .card:hover{
+      transform: translateY(-3px) scale(1.01);
+      border-color: rgba(59,130,246,.35);
+      box-shadow: 0 16px 38px rgba(17,24,39,.14);
+    }
+    .thumb{position:relative;width:100%;aspect-ratio:16/9;background: rgba(17,24,39,.04);overflow:hidden}
+    .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .meta{padding:12px 12px 14px}
+    .title{margin:0;font-size:14px;line-height:1.2;color:var(--txt);text-transform:lowercase}
+    a{color:inherit;text-decoration:none}
+    .badge{
+      display:inline-block;margin-top:8px;padding:4px 8px;border-radius:999px;font-size:12px;
+      color:var(--muted);border:1px solid rgba(17,24,39,.12);background: rgba(17,24,39,.03);
+      word-break:break-word;
+    }
+
+    /* si la pantalla es estrecha, mantener 4 por fila con scroll horizontal */
+    @media (max-width: 520px){
+      .wrap{padding:18px 12px 34px}
+      .gallery{overflow-x:auto;padding-bottom:8px}
+      .card{min-width:220px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Durmiendo en la calle</h1>
+
+      </div>
+      <p class="hint">archivo: <strong>index.html</strong></p>
+    </header>
+
+    <section class="gallery" aria-label="galería">
+<article class="card">
+        <a href="prologo-entre-las-sombras-y-la-esperanza.html">
+          <div class="thumb"><img src="0portada.jpg" alt="prólogo: entre las sombras y la esperanza"></div>
+          <div class="meta">
+            <p class="title">prólogo: entre las sombras y la esperanza</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="01-relato-bajo-las-estrellas-del-puente.html">
+          <div class="thumb"><img src="01.jpg" alt="bajo las estrellas del puente"></div>
+          <div class="meta">
+            <p class="title">bajo las estrellas del puente</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="02-relato-la-esquina-del-acordeon.html">
+          <div class="thumb"><img src="02.jpg" alt="la esquina del acordeón"></div>
+          <div class="meta">
+            <p class="title">la esquina del acordeón</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="03-relato-cartones-de-esperanza.html">
+          <div class="thumb"><img src="03.jpg" alt="cartones de la esperanza"></div>
+          <div class="meta">
+            <p class="title">cartones de la esperanza</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="04-relato-el-silencio-de-la-estacion.html">
+          <div class="thumb"><img src="04.jpg" alt="el silencio de la estación"></div>
+          <div class="meta">
+            <p class="title">el silencio de la estación</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="05-relato-el-reloj-sin-tiempo.html">
+          <div class="thumb"><img src="05.jpg" alt="el reloj sin tiempo"></div>
+          <div class="meta">
+            <p class="title">el reloj sin tiempo</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="06-relato-noches-en-el-boulevard.html">
+          <div class="thumb"><img src="06.jpg" alt="noches en el boulevard"></div>
+          <div class="meta">
+            <p class="title">noches en el boulevard</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="07-relato-la-sombra-del-teatro.html">
+          <div class="thumb"><img src="07.jpg" alt="la sombra del teatro"></div>
+          <div class="meta">
+            <p class="title">la sombra del teatro</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="08-relato-sombras-en-el-parque.html">
+          <div class="thumb"><img src="08.jpg" alt="sombras en el parque"></div>
+          <div class="meta">
+            <p class="title">sombras en el parque</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="09-relato-la-voz-de-la-esquina.html">
+          <div class="thumb"><img src="09.jpg" alt="la voz de la esquina"></div>
+          <div class="meta">
+            <p class="title">la voz de la esquina</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="10-relato-luces-de-neon.html">
+          <div class="thumb"><img src="10.jpg" alt="luces de neón"></div>
+          <div class="meta">
+            <p class="title">luces de neón</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="11-relato-bajo-la-lluvia.html">
+          <div class="thumb"><img src="11.jpg" alt="bajo la lluvia"></div>
+          <div class="meta">
+            <p class="title">bajo la lluvia</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="12-relato-el-guardian-de-los-coches.html">
+          <div class="thumb"><img src="10.jpg" alt="el guardián de los coches"></div>
+          <div class="meta">
+            <p class="title">el guardián de los coches</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="13-relato-el-banco-vacio.html">
+          <div class="thumb"><img src="13.jpg" alt="el banco vacío"></div>
+          <div class="meta">
+            <p class="title">el banco vacío</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="14-relato-refugio-bajo-las-luces.html">
+          <div class="thumb"><img src="14.jpg" alt="refugio bajo las luces"></div>
+          <div class="meta">
+            <p class="title">refugio bajo las luces</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="15-relato-suenos-de-carton.html">
+          <div class="thumb"><img src="15.jpg" alt="sueños de cartón"></div>
+          <div class="meta">
+            <p class="title">sueños de cartón</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="16-relato-el-vagabundo-de-los-mapas.html">
+          <div class="thumb"><img src="18.jpg" alt="el vagabundo de los mapas"></div>
+          <div class="meta">
+            <p class="title">el vagabundo de los mapas</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="17-relato-en-la-frontera-del-olvido.html">
+          <div class="thumb"><img src="16.jpg" alt="en la frontera del olvido"></div>
+          <div class="meta">
+            <p class="title">en la frontera del olvido</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="18-relato-la-guitarra-del-callejon.html">
+          <div class="thumb"><img src="17.jpg" alt="la guitarra del callejón"></div>
+          <div class="meta">
+            <p class="title">la guitarra del callejón</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="19-relato-el-refugio-del-metro.html">
+          <div class="thumb"><img src="19.jpg" alt="el refugio del metro"></div>
+          <div class="meta">
+            <p class="title">el refugio del metro</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="20-relato-el-ultimo-abrigo.html">
+          <div class="thumb"><img src="20.jpg" alt="el último abrigo"></div>
+          <div class="meta">
+            <p class="title">el último abrigo</p>
+
+          </div>
+        </a>
+      </article>
+<article class="card">
+        <a href="epilogo-ecos-de-historias-compartidas.html">
+          <div class="thumb"><img src="00eplilogo.jpg" alt="epílogo"></div>
+          <div class="meta">
+            <p class="title">epílogo</p>
+
+          </div>
+        </a>
+      </article>
+    </section>
+  </div>
+</body>
+</html>
